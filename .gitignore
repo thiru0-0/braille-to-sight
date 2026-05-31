@@ -21,6 +21,7 @@ dist/
 # YOLO training artifacts
 training/runs/
 runs/
+training/braillevision*/
 
 # OS
 .DS_Store
