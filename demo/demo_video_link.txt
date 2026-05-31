@@ -1,0 +1,19 @@
+# BrailleVision Demo Video
+
+## Link
+<!-- Replace with your actual demo video link -->
+https://drive.google.com/file/d/YOUR_VIDEO_ID/view
+
+## Video Contents
+
+The demo video should show:
+1. Opening the app in a browser
+2. Camera permission being granted
+3. Positioning a Braille paper in front of the camera
+4. Tapping Capture
+5. Seeing the translated text appear
+6. Using the Speak button for TTS output
+7. Using the Copy button
+8. Switching between Front/Back view
+9. Opening Settings and adjusting TTS rate
+10. High contrast mode toggle

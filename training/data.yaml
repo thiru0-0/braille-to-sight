@@ -1,0 +1,13 @@
+# BrailleVision — YOLOv8 Dataset Configuration
+# Points to the Braille Detection V2 dataset from Roboflow Universe
+
+# Absolute paths to the dataset
+train: /Users/thiru/THIRU-Space/PROJECTS/Braile Text identification/Braille Detection V2.v1i.yolov8/train/images
+val: /Users/thiru/THIRU-Space/PROJECTS/Braile Text identification/Braille Detection V2.v1i.yolov8/valid/images
+test: /Users/thiru/THIRU-Space/PROJECTS/Braile Text identification/Braille Detection V2.v1i.yolov8/test/images
+
+# Number of classes: 26 (A-Z)
+nc: 26
+
+# Class names
+names: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
