@@ -80,6 +80,8 @@ cd frontend && npm install && npm run dev
 # Open http://localhost:5173
 ```
 
+Model weights are not included in this repo. Download `best.pt` here and place it at `model/best.pt`:
+https://drive.google.com/file/d/14n_f72sdC2tJsvu0uLjLIndawItIB7X6/view?usp=sharing
 See [setup_instructions.md](setup_instructions.md) for detailed setup.
 
 ---
